@@ -1,0 +1,20 @@
+{
+  "name": "تِبيان – القرآن الكريم وعلومه",
+  "short_name": "تبيان",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ed",
+  "theme_color": "#073b32",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "description": "مصحف رقمي للقراءة والاستماع والحفظ"
+}
